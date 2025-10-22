@@ -1,0 +1,11 @@
+# Tài khoản Demo cho Sàn TMĐT S17
+
+Đây là các tài khoản được sử dụng để thử nghiệm các vai trò khác nhau trong ứng dụng.
+
+## Người bán (Admin)
+- **Email:** admin@shop.com
+- **Mật khẩu:** password123
+
+## Khách hàng
+- **Email:** khachhang@demo.com
+- **Mật khẩu:** password123
